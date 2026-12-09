@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Match Day</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">Campus Match Day</a>
+    <a class="button button-outline" href="#booking-form" data-scroll-target="booking-form">Book a seat</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Game day, together</p>
+      <h1 id="page-title">Cheer on your campus team.</h1>
+      <p>Pick a match, reserve your place, and bring the energy.</p>
+    </section>
+
+    <section class="section" aria-labelledby="schedule-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Upcoming games</p>
+          <h2 id="schedule-title">Match schedule</h2>
+        </div>
+      </div>
+      <article class="match-card">
+        <div class="match-date"><strong>FRI</strong><span>6:30 PM</span></div>
+        <div class="match-details">
+          <p class="match-label">Campus football</p>
+          <h3>Falcons <span>vs.</span> Tigers</h3>
+          <p>University Stadium · Student section</p>
+        </div>
+        <a class="button" href="#booking-form" data-scroll-target="booking-form">Book</a>
+      </article>
+    </section>
+
+    <section class="section booking-section" id="booking-form" aria-labelledby="booking-title">
+      <div>
+        <p class="eyebrow">Save your spot</p>
+        <h2 id="booking-title">Book your seat</h2>
+        <p class="booking-copy">Fill in your details and we’ll save a place for you.</p>
+      </div>
+      <form class="booking-form">
+        <label for="student-name">Your name</label>
+        <input id="student-name" name="name" type="text" autocomplete="name" required>
+        <label for="student-email">Student email</label>
+        <input id="student-email" name="email" type="email" autocomplete="email" required>
+        <button class="button" type="submit">Confirm booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>Campus Match Day · See you in the stands.</footer>
+</body>
+</html>
